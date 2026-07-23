@@ -11,21 +11,21 @@ import {
 } from "./Practice1.styles";
 
 const ApiPostPractice = () => {
-  const [newPost, setNewPost] = useState({
+  const [newPost, setNewPost] = useState({ // newpost에 정보를 따로 담아둠(코드 가독성 및 볼륨 조절을 위해)
     userId: "1",
     title: "",
     body: "",
   });
   const [postResponse, setPostResponse] = useState(null);
-
-  const postData = async () => {
+  // 포스트 핵심 내용
+  const postData = async () => { // post를 버튼에 넣어야 함 (버튼을 클릭했을 떄 전송이 되어야 하기 때문에)
     try {
       const response = await axios.post(
         "https://jsonplaceholder.typicode.com/posts",
         newPost,
       );
       console.log(response);
-      setPostResponse(response.data);
+      setPostResponse(response.data); // 적은 내용을 setPostResponse에 넣겠다
     } catch (error) {
       console.error("에러 내용:", error);
     }

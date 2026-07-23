@@ -10,7 +10,7 @@ import {
 } from './Practice1.styles';
 
 const ApiGetPractice = () => {
-  const [content, setContent] = useState([]);
+  const [content, setContent] = useState([]); // 초기 useState는 빈 값이고, setContent의 내용을 content에 넣겠다
 
   //콘솔에만 찍히도록
   const fetchConsoleData = async () => {
