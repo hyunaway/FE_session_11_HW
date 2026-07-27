@@ -53,7 +53,7 @@ const Practice2Page = () => {
     <>
       <Title title={"지금 서울에서 미세먼지 농도가 가장 높은 지역 TOP 3"} />
       <SecondWrapper>
-        {/* {데이터 저장할 state.length > 0 ? ( */}
+        {Weather.length > 0 ? (
         <>
           <RankingWrapper>
             <Ranking>1위: {Weather[0].MSRSTN_NM}</Ranking>
@@ -74,7 +74,9 @@ const Practice2Page = () => {
           </RankingDesWrapper>
           <Caution>마스크 꼭 쓰고 댕기세요 ~!</Caution>
         </>
-        {/* ) : (<p>데이터를 불러오는 중입니다...</p>)} */}
+        ) : (
+          <p>데이터를 불러오는 중입니다...</p>
+        )}
       </SecondWrapper>
     </>
   );
